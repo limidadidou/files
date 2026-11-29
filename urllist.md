@@ -20,3 +20,5 @@ Type https://limidadidou.github.io/files/download/block_bp.mcpack to obtain the 
 Type https://limidadidou.github.io/files/download/fireball.mcpack to obtain the fireballspawn behavour pack
 
 Type https://limidadidou.github.io/files/download/gomas.exe to obtain gomas
+
+Type https://limidadidou.github.io/files/download/lovefloresta.love to obtain lovefloresta
