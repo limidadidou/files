@@ -18,3 +18,5 @@ Type https://limidadidou.github.io/files/download/game2.bat to obtain an game
 Type https://limidadidou.github.io/files/download/block_bp.mcpack to obtain the block_bp behavour pack
 
 Type https://limidadidou.github.io/files/download/fireball.mcpack to obtain the fireballspawn behavour pack
+
+Type https://limidadidou.github.io/files/download/gomas.exe to obtain gomas
