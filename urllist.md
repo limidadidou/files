@@ -22,3 +22,5 @@ Type https://limidadidou.github.io/files/download/fireball.mcpack to obtain the 
 Type https://limidadidou.github.io/files/download/gomas.exe to obtain gomas
 
 Type https://limidadidou.github.io/files/download/lovefloresta.love to obtain lovefloresta
+
+Type https://limidadidou.github.io/files/download/async.exe to obtain async lovefloresta
