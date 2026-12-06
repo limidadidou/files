@@ -15,3 +15,4 @@
 * Type https://limidadidou.github.io/files/download/H.exe to obtain H# Compiler
 * Type https://limidadidou.github.io/files/download/isthiszip.dll to obtain IsThisZip dll
 * Type https://limidadidou.github.io/files/download/js.js to obtain js.js library
+* Type https://limidadidou.github.io/files/download/comed.com to obtain an msdos program that say hello world
