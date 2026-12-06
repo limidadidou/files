@@ -14,3 +14,4 @@
 * Type https://limidadidou.github.io/files/download/async.exe to obtain async lovefloresta
 * Type https://limidadidou.github.io/files/download/H.exe to obtain H# Compiler
 * Type https://limidadidou.github.io/files/download/isthiszip.dll to obtain IsThisZip dll
+* Type https://limidadidou.github.io/files/download/js.js to obtain js.js library
